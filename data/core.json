@@ -1643,7 +1643,7 @@
       {
         "status": "adopted",
         "org_credit": ["Better Food Foundation"],
-        "is_verified": true
+        "is_verified": false
       }
     ]
   },
@@ -4451,7 +4451,7 @@
     "default": [
       {
         "status": "adopted",
-        "date": "2021",
+        "date": "2023",
         "org_credit": ["Better Food Foundation", "New Roots Institute"],
         "is_verified": true
       }
