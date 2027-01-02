@@ -1569,9 +1569,9 @@
         "citations": [
           {
             "id": 104,
-            "type": "Press release",
+            "type": "Advocate report",
             "description": "Guilder Cafe – Sustainability",
-            "url": "https://www.guildercafe.com/sustainability",
+            "url": "https://www.betterfoodfoundation.org/resources/defaultveg-coffee-oatmilk-by-default",
             "notes": null,
             "attachments": [],
             "screenshots": []
@@ -4099,8 +4099,8 @@
           {
             "id": 110,
             "type": "Press release",
-            "description": "University of San Diego – Oat Milk Pilot at Aromas",
-            "url": "https://www.sandiego.edu/news/detail.php?_focus=88494",
+            "description": "Plant-based default at the University of San Diego's Aromas Cafe.",
+            "url": "https://www.sandiego.edu/newscenter/94099",
             "notes": null,
             "attachments": [],
             "screenshots": []
